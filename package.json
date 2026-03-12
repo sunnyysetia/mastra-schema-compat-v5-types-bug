@@ -1,0 +1,23 @@
+{
+  "name": "schema-compat-bug",
+  "version": "1.0.0",
+  "description": "Minimal reproduction: @mastra/schema-compat broken @internal/ai-sdk-v5 import causes createTool inputData to be `any`",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "dev": "mastra dev",
+    "build": "mastra build"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "@mastra/core": "^1.12.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.4.0",
+    "mastra": "^1.3.9",
+    "typescript": "^5.9.3"
+  }
+}
